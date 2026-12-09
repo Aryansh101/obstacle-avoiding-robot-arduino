@@ -1,7 +1,7 @@
 # obstacle-avoiding-robot-arduino
 An Arduino-based robot that detects obstacles with an ultrasonic sensor and steers around them on its own.
 
-![Robot](robot.jpg)
+![Robot]
 
 ## Components
 - Arduino Uno
@@ -21,7 +21,7 @@ The HC-SR04 measures the distance ahead. When an obstacle is closer than [X] cm,
 | L298N IN1-IN4 | [pins] |
 | L298N ENA/ENB | [pins] |
 
-![Circuit](circuit.jpg)
+![Circuit]
 
 ## Testing
 - Tested at different distances and on [surface].
